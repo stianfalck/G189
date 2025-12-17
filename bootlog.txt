@@ -1,0 +1,29 @@
+Starting main.py
+Loaded Menu Config
+Collecting garbage and instatiating model
+    -    Collected garbage
+Initializing Model
+    -   Importing modules
+      -   Importing States
+      -   Importing encoder
+      -   Importing MenuManager
+      -   Importing DataManager
+      -   Importing View
+      -   Imported all model modules
+    -   Initializing MenuManager
+    -   Initialized MenuManager
+    -   Initializing View
+      -   Setting up View Pins
+      -   Setting up View I2C
+        -   Done
+      -   Initializing I2cLcd
+        -   Done
+    -   Initialized View
+    -   Initialized Controller
+    -   Initializing DataManager
+      -   Importing modules
+        -   Done
+      -   Setting up DataManager SPI Pins
+        -   Done
+      -   Setting up DataManager SPI
+        -   Done
